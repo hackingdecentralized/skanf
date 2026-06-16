@@ -61,6 +61,10 @@ RUN conda tos accept --override-channels --channel https://repo.anaconda.com/pkg
 RUN conda create -y -n greed python=3.10 && \
     conda clean -afy
 
+# Init conda
+RUN conda init bash && \
+    echo "conda activate greed" >> ~/.bashrc
+
 # Make python/pip default to conda env
 ENV CONDA_DEFAULT_ENV=greed
 ENV PATH=$CONDA_DIR/envs/greed/bin:$PATH
