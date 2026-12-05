@@ -4,6 +4,7 @@
 
 # SKANF
 
+[![ACM DL](https://img.shields.io/badge/ACM%20DL-10.1145%2f3830454%2e3832723-0085CA?logo=ACM&logoColor=white)](https://dl.acm.org/doi/10.1145/3830454.3832723)
 [![arXiv](https://img.shields.io/badge/arXiv-2504.13398-b31b1b?logo=arxiv)](https://arxiv.org/abs/2504.13398)
 [![Docker Image](https://img.shields.io/badge/skanf:latest-blue?logo=docker)](https://hub.docker.com/r/dockerofsyang/skanf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -166,6 +167,7 @@ If you use SKANF in academic work, please cite:
   title={Insecurity Through Obscurity: Veiled Vulnerabilities in Closed-Source Contracts},
   author={Yang, Sen and Qin, Kaihua and Yaish, Aviv and Zhang, Fan},
   booktitle={Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security},
+  pages = {7178–7192},
   year={2026}
 }
 ```

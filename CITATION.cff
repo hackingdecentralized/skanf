@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use SKANF in your research, please cite the following paper."
+title: "SKANF"
+type: software
+authors:
+  - family-names: Yang
+    given-names: Sen
+  - family-names: Qin
+    given-names: Kaihua
+  - family-names: Yaish
+    given-names: Aviv
+  - family-names: Zhang
+    given-names: Fan
+repository-code: "https://github.com/hackingdecentralized/skanf"
+license: MIT
+keywords:
+  - smart contract
+  - ethereum
+  - obfuscation
+  - mev bot
+
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Yang
+      given-names: Sen
+    - family-names: Qin
+      given-names: Kaihua
+    - family-names: Yaish
+      given-names: Aviv
+    - family-names: Zhang
+      given-names: Fan
+  title: "Insecurity Through Obscurity: Veiled Vulnerabilities in Closed-Source Contracts"
+  year: 2026
+  collection-title: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
+  collection-type: proceedings
+  conference:
+    name: "ACM SIGSAC Conference on Computer and Communications Security"
+    alias: "CCS '26"
+    location: "The Hague, Netherlands"
+  publisher:
+    name: "Association for Computing Machinery"
+    address: "New York, NY, USA"
+  isbn: "9798400728716"
+  doi: "10.1145/3830454.3832723"
+  url: "https://doi.org/10.1145/3830454.3832723"
+  start: 7178
+  end: 7192
+  pages: 15
+  keywords:
+    - smart contract
+    - ethereum
+    - obfuscation
+    - mev bot
